@@ -3,7 +3,7 @@
 - **Module:** Provider & Model Routing for AI-Native Engineering Workflows (`SE-M7`)
 - **Tracker:** AC-26
 - **Harness:** OpenCode (v2.4.3) in VS Code terminal
-- **Repo:** `AnishChaurasiaCel/Bug-Tracker`
+- **Repo:** [AnishChaurasiaCel/Bug-Tracker](https://github.com/AnishChaurasiaCel/Bug-Tracker)
 - **Models Compared:**
   - **Claude Opus 5.5** (`Anthropic` · `medium` effort) — Commit: `14c4abdc447bff4c15295f7bcdf650c3d4483695`
   - **DeepSeek V4.1 Flash Free** (`Personal / OpenCode` · `low` effort) — Commit: `735459b86299c80551b336ef0d5a03ff7a748452`
