@@ -19,7 +19,7 @@
 ## What Happened in Each Run
 
 ### Run 1: Claude Opus 5.5 (`Anthropic`)
-- **Commit:** `14c4abdc447bff4c15295f7bcdf650c3d4483695` (13 files changed)
+**Commit:** [14c4abdc447bff4c15295f7bcdf650c3d4483695](https://github.com/AnishChaurasiaCel/Bug-Tracker/commit/14c4abdc447bff4c15295f7bcdf650c3d4483695) (13 files changed)
 - **Usage & Cost:** 110,392 tokens (11% context) · 6m 39s · $2.28
 - **Observations:**
   - Before changing any styles, Opus read through the existing test files (`themeTokens.test.ts`, `StatusBadge.test.tsx`, `DashboardPage.test.tsx`, and `bugDisplay.test.ts`). Because it checked those first, it updated the test assertions for the new dark-mode hex colors and added tests for contrast and status pills.
@@ -29,7 +29,7 @@
   - One minor downside visually: giving all 6 KPI cards full pastel backgrounds in light mode looks a bit loud compared to plain white cards.
 
 ### Run 2: DeepSeek V4.1 Flash Free (`OpenCode`)
-- **Commit:** `735459b86299c80551b336ef0d5a03ff7a748452` (7 files changed)
+- **Commit:** [15b2cdd73a5d0916e184a8fe64b688c057dd84ee](https://github.com/AnishChaurasiaCel/Bug-Tracker/commit/15b2cdd73a5d0916e184a8fe64b688c057dd84ee) (7 files changed)
 - **Usage & Cost:** 80,387 tokens (40% context) · fast turnaround · $0.00 (Free)
 - **Observations:**
   - DeepSeek stayed strictly inside the UI and Tailwind config files (`tailwind.config.js`, `index.css`, `AppLayout.tsx`, `DashboardPage.tsx`, `StatTile.tsx`, `DistributionBarChart.tsx`, `StatusBadge.tsx`).
