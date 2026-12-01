@@ -41,20 +41,12 @@
 
 ## Evidence Screenshots
 
-### 1. Mid-Session Model Switch in OpenCode (`/models`)
-![OpenCode Command Menu](./assets/Screenshot%202026-12-01%20131411.png)
-![Model Picker Selection](./assets/Screenshot%202026-12-01%20131551.png)
-![Active Model Switched to Claude Opus 5.5](./assets/Screenshot%202026-12-01%20131602.png)
-
-### 2. Baseline Dashboard (Before Refactor)
-![Baseline Dashboard](./assets/Screenshot%202026-12-01%20155102.png)
-
-### 3. Run 1 — Claude Opus 5.5 (`Anthropic`)
+### 1. Run 1 — Claude Opus 5.5 (`Anthropic`)
 ![Claude Opus 5.5 Prompt Execution](./assets/Screenshot%202026-12-01%20161251.png)
 ![Claude Opus 5.5 Summary Output](./assets/Screenshot%202026-12-01%20161311.png)
 ![Claude Opus 5.5 Dashboard Result](./assets/Screenshot%202026-12-01%20161231.png)
 
-### 4. Run 2 — DeepSeek V4.1 Flash Free (`OpenCode`)
+### 2. Run 2 — DeepSeek V4.1 Flash Free (`OpenCode`)
 ![DeepSeek Summary Output](./assets/Screenshot%202026-12-01%20163116.png)
 ![DeepSeek Dashboard Result](./assets/Screenshot%202026-12-01%20163032.png)
 
